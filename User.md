@@ -18,7 +18,7 @@ password={password}
    "existing":true
 }
 ```
-`401` **Unauthorized** When no user is signed in
+`401` **Unauthorized** When no user is signed in as current session
 ```
 ```
 
