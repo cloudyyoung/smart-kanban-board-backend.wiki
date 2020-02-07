@@ -28,17 +28,13 @@
                "id":"2",                            // column id
                "title":"doing",                     // column name
                "note":"",
-               "event":[                            // event array of column "doing" of board "study"
-
-               ]
+               "event":[]                           // event array of column "doing" of board "study"
             },
             {
                "id":"3",                            // column id
                "title":"done",                      // column name
                "note":"",
-               "event":[                            // event array of column "done" of board "study"
-
-               ]
+               "event":[]                           // event array of column "done" of board "study"
             }
          ]
       }
