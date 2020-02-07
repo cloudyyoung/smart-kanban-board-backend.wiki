@@ -9,12 +9,12 @@ All requests must be submitted to the above address.
 ### Standard
 The API roughly follows the standard of **[Microsoft REST API Guidelines](https://github.com/microsoft/api-guidelines/)**.   
 
-### Notice for developer
+### Notice to developer
 According to Microsoft REST API Guidelines, Section 6 Rule 1 "Ignore rule", it states:
 > For loosely coupled clients where the exact shape of the data is not known before the call, if the server returns something the client wasn't expecting, the client MUST safely ignore it.   
 > Some services MAY add fields to responses without changing versions numbers. Services that do so MUST make this clear in their documentation and clients MUST ignore unknown fields.
 
-## Method
+### Method
 There are some methods that will be allowed to send requests and they all for different scenarios:
 - GET: To access an object or a list of objects
 - POST: To create a new object
