@@ -8,8 +8,8 @@
 ```
 {
    "username":"cloudy",
-   "id":"1",
-   "sessid":"38urp69asi5qhsco0btcv6ilu0",
+   "id":"1", // user id
+   "sessid":"38urp69asi5qhsco0btcv6ilu0", // PHPSESSID, session id
    "authenticated":true,
    "existing":true
 }
