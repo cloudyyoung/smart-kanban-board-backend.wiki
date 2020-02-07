@@ -7,7 +7,8 @@ The base URL for all requests is: **[https://kanban.proj.meonc.studio/api](https
 All requests must be submitted to the above address.
 
 ### Standard
-The API roughly follows the standard of **[Microsoft REST API Guidelines](https://github.com/microsoft/api-guidelines/)**.   
+All APIs are RESTful APIs.   
+They roughly follow the standard of **[Microsoft REST API Guidelines](https://github.com/microsoft/api-guidelines/)**.   
 
 ### Notice to developer
 According to Microsoft REST API Guidelines, Section 6 Rule 1 "Ignore rule", it states:
