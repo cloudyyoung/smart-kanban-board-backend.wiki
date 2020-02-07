@@ -1,5 +1,5 @@
 ## Access current user's information
-`POST` **[/user](https://kanban.proj.meonc.studio/api/user)**   
+`POST` **[/users/me](https://kanban.proj.meonc.studio/api/users/me)**   
 ### Return value
 `200` **OK**
 ```
@@ -17,7 +17,7 @@
 
 
 ## Access an user's information in specific by id or username
-`GET` **[/user/{id|username}](https://kanban.proj.meonc.studio/api/user/2)**   
+`GET` **[/users/{id|username}](https://kanban.proj.meonc.studio/api/users/2)**   
 
 ### Return value
 `200` **OK**
@@ -39,7 +39,7 @@
 
 ## User sign-In
 
-`PUT` **[/user/authentication](https://kanban.proj.meonc.studio/api/user/authentication)**    
+`PUT` **[/users/authentication](https://kanban.proj.meonc.studio/api/users/authentication)**    
 ```
 username={username}
 password={password}
