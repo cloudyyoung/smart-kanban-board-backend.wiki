@@ -1,10 +1,5 @@
 ## Access current user's information
 `POST` **[/user](https://kanban.proj.meonc.studio/api/user)**   
-```
-username={username}
-password={password}
-```
-
 ### Return value
 `200` **OK**
 ```
@@ -44,12 +39,23 @@ password={password}
 
 ## User sign-In
 
-`POST` **[/user/signin](https://kanban.proj.meonc.studio/api/user/signin)**    
+`POST` **[/user/authentication](https://kanban.proj.meonc.studio/api/user/authentication)**    
+```
+username={username}
+password={password}
+```
 
 ### Return Value
 `200` **OK** User is successfully signed in
 ```
+{
+   "username":"{username}",
+   "id":{id},
+   "sessid":"", // ignore
+   "authenticated":false, // ignore
+   "existing":true
+}
 ```
-`403` **Incorrect User**
+`403` **Failed Authentication**
 ```
 ```
