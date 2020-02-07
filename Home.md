@@ -7,12 +7,21 @@ The base URL for all requests is: **[https://kanban.proj.meonc.studio/api](https
 All requests must be submitted to the above address.
 
 ### Standard
-The API follows the standard of **[Microsoft REST API Guidelines](https://github.com/microsoft/api-guidelines/)**.   
+The API roughly follows the standard of **[Microsoft REST API Guidelines](https://github.com/microsoft/api-guidelines/)**.   
 
 ### Notice for developer
 According to Microsoft REST API Guidelines, Section 6 Rule 1 "Ignore rule", it states:
 > For loosely coupled clients where the exact shape of the data is not known before the call, if the server returns something the client wasn't expecting, the client MUST safely ignore it.   
 > Some services MAY add fields to responses without changing versions numbers. Services that do so MUST make this clear in their documentation and clients MUST ignore unknown fields.
+
+## Method
+There are some methods that will be allowed to send requests and they all for different scenarios:
+- GET: To access an object or a list of objects
+- POST: To create a new object
+- PATCH: To update an object
+- PUT: To replace an existing object
+- DELETE: To delete an object
+All methods must be applied to its specified purpose for a request.
 
 ### HTTP status code
 By following REST guidelines, the HTTP status code will be used as the request status code in all requests.
