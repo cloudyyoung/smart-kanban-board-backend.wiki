@@ -15,7 +15,7 @@ According to Microsoft REST API Guidelines, Section 6 Rule 1 "Ignore rule", it s
 > For loosely coupled clients where the exact shape of the data is not known before the call, if the server returns something the client wasn't expecting, the client MUST safely ignore it.   
 > Some services MAY add fields to responses without changing versions numbers. Services that do so MUST make this clear in their documentation and clients MUST ignore unknown fields.
 
-### Method
+## Method
 There are some methods that will be allowed to send requests and they all for different scenarios:
 - GET: To access an object or a list of objects
 - POST: To create a new object
@@ -25,7 +25,7 @@ There are some methods that will be allowed to send requests and they all for di
 
 All methods must be applied to its specified purpose for a request.
 
-### HTTP status code
+## HTTP status code
 By following REST guidelines, the HTTP status code will be used as the request status code in all requests.
 Generally, for a request:
 - 200: It's ok or succeeds
@@ -36,13 +36,35 @@ Generally, for a request:
 - 405: Method not allowed
 - 406: Not acceptable
 
-### Return values
+## Return values
 The return values are all in [JSON](https://en.wikipedia.org/wiki/JSON) format if there are any.
 
-### How to read documentation
+## How to read documentation
 `Request Method` **Request URL/**
 #### Return value
 `Status Code` **Status**
 ```
 Here are the return values, or empty if no return value.
+```
+
+## Data structure
+The following is a general structure of Board data:
+```
+Kanban: [
+    Boards: [
+        Columns: [
+            Events,
+            Events
+        ],
+        Columns: [
+            Events
+        ]
+    ],
+    Boards: [
+        Columns: [
+            Events,
+            Events
+        ]
+    ],
+]
 ```
