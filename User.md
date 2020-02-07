@@ -1,6 +1,6 @@
 # User
 
-## Access current's user information
+## Access current user's information
 `POST` **[/user](https://kanban.proj.meonc.studio/api/user)**   
 ```
 username={username}
