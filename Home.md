@@ -20,7 +20,8 @@ There are some methods that will be allowed to send requests and they all for di
 - POST: To create a new object
 - PATCH: To update an object
 - PUT: To replace an existing object
-- DELETE: To delete an object   
+- DELETE: To delete an object
+
 All methods must be applied to its specified purpose for a request.
 
 ### HTTP status code
