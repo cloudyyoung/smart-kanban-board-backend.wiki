@@ -38,3 +38,11 @@ Generally, for a request:
 
 ### Return values
 The return values are all in [JSON](https://en.wikipedia.org/wiki/JSON) format if there are any.
+
+### How to read documentation
+`Request Method` **Request URL/**
+#### Return value
+`Status Code` **Status**
+```
+Here are the return values, or empty if no return value.
+```
