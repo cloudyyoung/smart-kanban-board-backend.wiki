@@ -35,4 +35,4 @@ Generally, for a request:
 - 406: Not acceptable
 
 ### Return values
-The return values are usually in [JSON](https://en.wikipedia.org/wiki/JSON) format if there are.
+The return values are all in [JSON](https://en.wikipedia.org/wiki/JSON) format if there are any.
