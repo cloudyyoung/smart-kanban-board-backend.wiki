@@ -41,7 +41,7 @@ note={note}        // Optional
 `540` Server Error
 ```
 ```
-❗Notice: If errors occurs other than 540, it will fail silently and return 200.
+❗Notice: If errors occur other than 540, it will fail silently and return 200.
 
 ## Delete a Board
 `DELETE` **[/boards/{board_id}](https://kanban.proj.meonc.studio/api/boards/1)**
@@ -52,4 +52,4 @@ note={note}        // Optional
 `540` Server Error
 ```
 ```
-❗Notice: If errors occurs other than 540, it will fail silently and return 200.
+❗Notice: If errors occur other than 540, it will fail silently and return 200.
