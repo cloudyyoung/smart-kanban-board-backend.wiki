@@ -39,7 +39,7 @@
 
 ## User sign-In
 
-`POST` **[/user/authentication](https://kanban.proj.meonc.studio/api/user/authentication)**    
+`PUT` **[/user/authentication](https://kanban.proj.meonc.studio/api/user/authentication)**    
 ```
 username={username}
 password={password}
