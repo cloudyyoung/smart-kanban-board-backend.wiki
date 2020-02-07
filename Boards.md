@@ -35,7 +35,10 @@ note={note}        // Optional
   "note": "{note}"
 }
 ```
-❗Notice: If error occured, it will fail silently and return 200.
+`540` Error
+```
+```
+❗Notice: If errors occurs other than 540, it will fail silently and return 200.
 
 ## Delete a Board
 `DELETE` **[/boards/{board_id}](https://kanban.proj.meonc.studio/api/boards/1)**
@@ -43,4 +46,7 @@ note={note}        // Optional
 `200` OK
 ```
 ```
-❗Notice: If error occured, it will fail silently and return 200.
+`540` Error
+```
+```
+❗Notice: If errors occurs other than 540, it will fail silently and return 200.
