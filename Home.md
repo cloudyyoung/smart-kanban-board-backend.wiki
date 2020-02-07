@@ -13,3 +13,17 @@ The API follows the standard of **[Microsoft REST API Guidelines](https://github
 According to Microsoft REST API Guidelines, Section 6 Rule 1 "Ignore rule", it states:
 > For loosely coupled clients where the exact shape of the data is not known before the call, if the server returns something the client wasn't expecting, the client MUST safely ignore it.   
 > Some services MAY add fields to responses without changing versions numbers. Services that do so MUST make this clear in their documentation and clients MUST ignore unknown fields.
+
+### HTTP status code
+By following REST guidelines, the HTTP status code will be used as the request status code in all requests.
+Generally, for a request:
+- 200: It's ok or succeeds
+- 201: Something is created
+- 202: Something is accepted
+- 401: Unauthorized, need user authentication before making this request
+- 403: Forbidden, the current user does not have the authority to access
+- 405: Method not allowed
+- 406: Not acceptable
+
+### Return values
+The return values are usually in [JSON](https://en.wikipedia.org/wiki/JSON) format if there are.
