@@ -11,9 +11,9 @@ password={password}
 `200` **OK**
 ```
 {
-   "username":"cloudy",
-   "id":"1", // user id
-   "sessid":"38urp69asi5qhsco0btcv6ilu0", // PHPSESSID, session id
+   "username":"{username}",
+   "id":{id}, // user id
+   "sessid":"{user_sessid}", // PHPSESSID, session id
    "authenticated":true, // if this user is signed in, as current session
    "existing":true
 }
@@ -30,8 +30,8 @@ password={password}
 `200` **OK**
 ```
 {
-   "username":"random_guy",
-   "id":"2",
+   "username":"{username}",
+   "id":{id},
    "sessid":"", // ignore
    "authenticated":false, // ignore
    "existing":true
