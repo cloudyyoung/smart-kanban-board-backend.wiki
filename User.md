@@ -1,5 +1,3 @@
-# User
-
 ## Access current user's information
 `POST` **[/user](https://kanban.proj.meonc.studio/api/user)**   
 ```
