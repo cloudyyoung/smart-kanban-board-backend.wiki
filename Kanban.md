@@ -1,5 +1,3 @@
-# Kanban
-
 ## Fetch current user's kanban boards
 `GET` **[/kanban/](https://kanban.proj.meonc.studio/api/kanban/)**
 ### Return value
