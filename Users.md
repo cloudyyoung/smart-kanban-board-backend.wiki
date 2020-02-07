@@ -1,4 +1,4 @@
-## Access current user's information
+## Access current User's information
 `POST` **[/users/me](https://kanban.proj.meonc.studio/api/users/me)**   
 ### Return value
 `200` **OK**
@@ -16,7 +16,7 @@
 ```
 
 
-## Access an user's information in specific by id or username
+## Access an User's information in specific by id or username
 `GET` **[/users/{id|username}](https://kanban.proj.meonc.studio/api/users/2)**   
 
 ### Return value
