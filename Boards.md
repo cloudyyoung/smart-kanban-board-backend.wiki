@@ -120,7 +120,7 @@ note={note}        // Optional
 {
   "error": {
     "code": 540,
-    "message": "Fail to update by database error",
+    "message": "Fail to delete by database error",
     "details": {details}
   }
 }
