@@ -35,6 +35,8 @@ Generally, for a request:
 - 403: Forbidden, the current user does not have the authority to access
 - 405: Method not allowed
 - 406: Not acceptable
+- 500: Server error (by inappropriate coding)
+- 540: Service error (by client request)
 
 ## Return values
 The return values are all in [JSON](https://en.wikipedia.org/wiki/JSON) format if there are any.
