@@ -78,7 +78,7 @@ note={note}        // Optional
 ## Delete a Board
 `DELETE` **[/boards/{board_id}](https://kanban.proj.meonc.studio/api/boards/1)**
 ### Return value
-`200` OK
+`204` No Content
 ```
 ```
 `406` Not Acceptable
