@@ -30,7 +30,7 @@ By following REST guidelines, the HTTP status code will be used as the request s
 Generally, for a request:
 - 200: It's ok or succeeds
 - 201: Something is created
-- 202: Something is accepted
+- 204: It's processed and nothing returned
 - 401: Unauthorized, need user authentication before making this request
 - 403: Forbidden, the current user does not have the authority to access
 - 405: Method not allowed
