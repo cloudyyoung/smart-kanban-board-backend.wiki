@@ -6,7 +6,7 @@ title={title}
 note={note}        // Optional
 ```
 ### Return value
-`200` **OK**
+`201` **Created**
 ```
 {
   "id": "{board_id}",        // The id of new created board
