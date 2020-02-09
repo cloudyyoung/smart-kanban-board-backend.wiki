@@ -15,11 +15,27 @@ note={note}        // Optional
   "note": "{note}"
 }
 ```
-`406` Lack of Param
+`406` Not Acceptable
 ```
+{
+  "error": {
+    "code": 406,
+    "message": "Missing Params",
+    "details": {
+      "missing": [{missing_params}]
+    }
+  }
+}
 ```
 `540` Server Error
 ```
+{
+  "error": {
+    "code": 540,
+    "message": "Fail to create by database error",
+    "details": {details}
+  }
+}
 ```
 
 ## Update a Board
@@ -38,10 +54,26 @@ note={note}        // Optional
   "note": "{note}"
 }
 ```
+`406` Not Acceptable
+```
+{
+  "error": {
+    "code": 403,
+    "message": "Could Not Find Board",
+    "details": null
+  }
+}
+```
 `540` Server Error
 ```
+{
+  "error": {
+    "code": 540,
+    "message": "Fail to update by database error",
+    "details": {details}
+  }
+}
 ```
-❗Notice: If errors occur other than 540, it will fail silently and return 200.
 
 ## Delete a Board
 `DELETE` **[/boards/{board_id}](https://kanban.proj.meonc.studio/api/boards/1)**
@@ -49,7 +81,23 @@ note={note}        // Optional
 `200` OK
 ```
 ```
+`406` Not Acceptable
+```
+{
+  "error": {
+    "code": 403,
+    "message": "Could Not Find Board",
+    "details": null
+  }
+}
+```
 `540` Server Error
 ```
+{
+  "error": {
+    "code": 540,
+    "message": "Fail to update by database error",
+    "details": {details}
+  }
+}
 ```
-❗Notice: If errors occur other than 540, it will fail silently and return 200.
