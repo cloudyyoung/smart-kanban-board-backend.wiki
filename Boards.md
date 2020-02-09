@@ -1,5 +1,29 @@
-## Create a new Board
+## Get all Board
+`GET` **[/boards](https://kanban.proj.meonc.studio/api/boards/)**
+### Return value
+`200` OK
+```
+{
+  "boards": [{array_of_boards}]
+}
+```
 
+## Get specific Board
+`GET` **[/boards/{board_id}](https://kanban.proj.meonc.studio/api/boards/)**
+### Return value
+`200` OK
+```
+{
+  "id": {board_id},
+  "user_id": {user_id},
+  "title": "{board_title}",
+  "note": "{board_note}",
+  "columns": [{columns}]
+}
+```
+
+
+## Create a new Board
 `POST` **[/boards](https://kanban.proj.meonc.studio/api/boards/)**
 ```
 title={title}
