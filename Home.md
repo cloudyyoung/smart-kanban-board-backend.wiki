@@ -28,14 +28,15 @@ All methods must be applied to its specified purpose for a request.
 ## HTTP status code
 By following REST guidelines, the HTTP status code will be used as the request status code in all requests.
 Generally, for a request:
-- 200: It's ok or succeeds
-- 201: Something is created
-- 204: It's processed and nothing returned
+- 200: Ok or succeeds
+- 201: Resource created
+- 204: Processed and nothing returned
 - 401: Unauthorized, need user authentication before making this request
 - 403: Forbidden, the current user does not have the authority to access
 - 405: Method not allowed
 - 406: Not acceptable
 - 500: Server error (by inappropriate coding)
+- 501: Requested method is not implemented
 - 540: Service error (by client request)
 
 ## Return values
