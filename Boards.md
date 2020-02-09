@@ -27,7 +27,7 @@ note={note}        // Optional
   }
 }
 ```
-`540` Server Error
+`540` Service Error
 ```
 {
   "error": {
@@ -64,7 +64,7 @@ note={note}        // Optional
   }
 }
 ```
-`540` Server Error
+`540` Service Error
 ```
 {
   "error": {
@@ -91,7 +91,7 @@ note={note}        // Optional
   }
 }
 ```
-`540` Server Error
+`540` Service Error
 ```
 {
   "error": {
