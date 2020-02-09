@@ -1,5 +1,7 @@
 ## Get all Board
 `GET` **[/boards](https://kanban.proj.meonc.studio/api/boards/)**
+### Force Fetch
+This request will fetch all Column of all Board.
 ### Return value
 `200` OK
 ```
@@ -10,6 +12,8 @@
 
 ## Get specific Board
 `GET` **[/boards/{board_id}](https://kanban.proj.meonc.studio/api/boards/)**
+### Force Fetch
+This request will fetch the Column of the specified Board.
 ### Return value
 `200` OK
 ```
