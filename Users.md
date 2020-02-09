@@ -13,6 +13,13 @@
 ```
 `401` **Unauthorized** When no user is signed in as current session
 ```
+{
+  "error": {
+    "code": 401,
+    "message": "Unauthorized",
+    "details": null
+  }
+}
 ```
 
 
@@ -32,9 +39,23 @@
 ```
 `404` **Not Found** No user is found by query
 ```
+{
+  "error": {
+    "code": 404,
+    "message": "No Matching User",
+    "details": null
+  }
+}
 ```
 `401` **Unauthorized**
 ```
+{
+  "error": {
+    "code": 401,
+    "message": "Unauthorized",
+    "details": null
+  }
+}
 ```
 
 ## User sign-In
@@ -56,6 +77,13 @@ password={password}
    "existing":true
 }
 ```
-`403` **Failed Authentication**
+`403` **Forbidden**
 ```
+{
+  "error": {
+    "code": 403,
+    "message": "Failed Authentication",
+    "details": null
+  }
+}
 ```
