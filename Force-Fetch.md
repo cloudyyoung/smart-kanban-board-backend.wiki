@@ -5,7 +5,7 @@ To reduce the query on the database for the server, the server will normally ret
 For the requests that support Force Fetch, simply add `?force` at the end of the URL.  
 
 ## Example
-- Applying Force Fetch on Kanban, the original request URL would look like:   
+- Before applying Force Fetch on Kanban, the original request URL would look like:   
    - `https://server_base_domain/api/kanban`   
 - By applying Force Fetch, the modified request URL would look like:   
    - `https://server_base_domain/api/kanban?force`
