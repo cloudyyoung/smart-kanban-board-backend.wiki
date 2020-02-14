@@ -1,7 +1,5 @@
 ## Fetch current user's kanban boards
 `GET` **[/kanban/](https://kanban.proj.meonc.studio/api/kanban/)**
-### Force Fetch
-This request will fetch all Board, Columns and Event.
 ### Return value
 `200` **OK**
 ```
