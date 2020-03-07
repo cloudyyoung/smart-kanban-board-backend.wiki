@@ -4,6 +4,8 @@
 `200` **OK**
 ```
 {
+   "id": 1,
+   "type": "Kanban",
    "boards":[                                        // array of all boards
       {
          "id":"1",                                  // board id
