@@ -10,6 +10,7 @@
   "columns|events": [{child_nodes}]
 }
 ```
+
 `404` Not Found
 ```
 {
@@ -32,7 +33,6 @@
   }
 }
 ```
-```
 `540` Service Error
 ```
 {
@@ -43,6 +43,7 @@
   }
 }
 ```
+
 ## Create a new Node
 `POST` **[/boards|columns|events](https://kanban.proj.meonc.studio/api/boards|columns|events/)**
 ```
