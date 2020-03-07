@@ -15,24 +15,34 @@
 {
   "error": {
     "code": 404,
-    "message": "Target Not Found",
+    "message": "[Type] Not Found",
     "details": null
   }
 }
 ```
-`406` Not Acceptable
+`449` Retry With
 ```
 {
   "error": {
-    "code": 406,
-    "message": "Missing Params",
+    "code": 449,
+    "message": "Missing Parameters",
     "details": {
       "missing": [{missing_params}]
     }
   }
 }
 ```
-
+```
+`540` Service Error
+```
+{
+  "error": {
+    "code": 540,
+    "message": "Service Error",
+    "details": {details}
+  }
+}
+```
 ## Create a new Node
 `POST` **[/boards|columns|events](https://kanban.proj.meonc.studio/api/boards|columns|events/)**
 ```
@@ -53,17 +63,17 @@ note={note}        // Optional
 {
   "error": {
     "code": 404,
-    "message": "Target Not Found",
+    "message": "[Parent Type] Not Found",
     "details": null
   }
 }
 ```
-`406` Not Acceptable
+`449` Retry With
 ```
 {
   "error": {
-    "code": 406,
-    "message": "Missing Params",
+    "code": 449,
+    "message": "Missing Parameters",
     "details": {
       "missing": [{missing_params}]
     }
@@ -75,7 +85,7 @@ note={note}        // Optional
 {
   "error": {
     "code": 540,
-    "message": "Fail to create by database error",
+    "message": "Service Error",
     "details": {details}
   }
 }
@@ -88,7 +98,7 @@ title={title}      // Optional
 note={note}        // Optional
 ```
 ### Return value
-`200` OK
+`202` Accepted
 ```
 {
   "id": "{node_id}",        // The id of updated board
@@ -101,17 +111,17 @@ note={note}        // Optional
 {
   "error": {
     "code": 404,
-    "message": "Target Not Found",
+    "message": "[Type] Not Found",
     "details": null
   }
 }
 ```
-`406` Not Acceptable
+`449` Retry With
 ```
 {
   "error": {
-    "code": 406,
-    "message": "Missing Params",
+    "code": 449,
+    "message": "Missing Parameters",
     "details": {
       "missing": [{missing_params}]
     }
@@ -123,7 +133,7 @@ note={note}        // Optional
 {
   "error": {
     "code": 540,
-    "message": "Fail to update by database error",
+    "message": "Service Error",
     "details": {details}
   }
 }
@@ -140,17 +150,17 @@ note={note}        // Optional
 {
   "error": {
     "code": 404,
-    "message": "Target Not Found",
+    "message": "[Type] Not Found",
     "details": null
   }
 }
 ```
-`406` Not Acceptable
+`449` Retry With
 ```
 {
   "error": {
-    "code": 406,
-    "message": "Missing Params",
+    "code": 449,
+    "message": "Missing Parameters",
     "details": {
       "missing": [{missing_params}]
     }
@@ -162,7 +172,7 @@ note={note}        // Optional
 {
   "error": {
     "code": 540,
-    "message": "Fail to delete by database error",
+    "message": "Service Error",
     "details": {details}
   }
 }
