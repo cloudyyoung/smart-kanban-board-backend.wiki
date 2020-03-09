@@ -93,7 +93,7 @@ note={note}        // Optional
 ```
 
 ## Update a Node
-`PATCH` **[/boards|columns|events/{node_id}](https://kanban.proj.meonc.studio/api/boards|columns|events/1)**
+`PATCH`|`PUT` **[/boards|columns|events/{node_id}](https://kanban.proj.meonc.studio/api/boards|columns|events/1)**
 ```
 title={title}      // Optional
 note={note}        // Optional
