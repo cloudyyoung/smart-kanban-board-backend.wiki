@@ -87,3 +87,28 @@ password={password}
   }
 }
 ```
+
+## User Sign-up
+`POST` **[/users/](https://kanban.proj.meonc.studio/api/users/)**    
+
+```
+username={username}
+password={password}
+security_question={security_question}
+security_answer={security_answer}
+```
+### Return Value
+`204` **Created** User is successfully signed up
+```
+```
+
+`412` **Precondition Fail**
+```
+{
+  "error": {
+    "code": 412,
+    "message": "{Reason}",
+    "details": null
+  }
+}
+```
